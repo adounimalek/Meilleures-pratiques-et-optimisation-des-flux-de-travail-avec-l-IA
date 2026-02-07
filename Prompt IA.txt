@@ -1,0 +1,13 @@
+   //Prompt IA utilisée:
+
+Analyse le code HTML/CSS suivant qui contient des erreurs de syntaxe
+et des problèmes de mise en page.
+
+1. Identifie toutes les erreurs HTML et CSS.
+2. Corrige-les en utilisant une syntaxe valide et des propriétés CSS en anglais.
+3. Améliore la mise en page pour obtenir une carte de prix propre et lisible.
+4. Transforme le code en un composant réutilisable sous forme de fonction
+   PricingCard(title, price, features).
+5. Fournis un code final fonctionnel, maintenable et testable dans un navigateur.
+
+Retourne le code corrigé et explique brièvement les corrections effectuées.
